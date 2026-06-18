@@ -37,7 +37,7 @@ function showLetter() {
     document.querySelector(".panda").innerHTML =
         "🐼💖";
 
-    document.querySelector("button").innerHTML =
+    document.querySelector(".mainBtn").innerHTML =
         "I Love You Bubu ❤️";
 
     for(let i=0;i<50;i++){
